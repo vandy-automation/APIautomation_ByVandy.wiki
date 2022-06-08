@@ -1,21 +1,3 @@
 Get Request:
 
-`public void getRequest() {`
-               `request = RestAssured.given()`
-              `.baseUri("http://admin.newdiningedge.baitek.org:8100/api")`
-              `.header("ContentType", "application/json")`
-              `.cookie("PHPSESSID", constant.getPhpSessId())`
-              `.basePath("/companies")`
-             `.queryParam("page",1);`
-
- `public void iTriggerTheGetRequest() {`
-        `response = request.get();`
-    `}`
-
-`public void verifyTheSuccessCodeResponseOfTheAPI() {`
-        `int status_code = response.getStatusCode();`
-        `System.out.println(status_code);`
-        `Assert.assertEquals(200, status_code);`
-        `response.prettyPrint();`
-
-        `System.out.println("Passed");`
+![getrequest](https://user-images.githubusercontent.com/76168912/172588883-46dc2507-505e-4df3-a8f5-3879e0c9ad13.PNG)
